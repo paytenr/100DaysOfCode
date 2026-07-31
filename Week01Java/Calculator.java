@@ -6,18 +6,11 @@ import java.util.Scanner;
 //Day 1: Calculator
 
 public class Calculator{
-
         static double input1;
         static double input2;
         static String operation;
         static Scanner scanner = new Scanner(System.in);
-
-
-
-
     public static void main(String[] args){
-
-
         //calculator design
         printCalc();
         selectingNums();
